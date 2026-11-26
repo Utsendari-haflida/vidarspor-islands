@@ -1,0 +1,1851 @@
+{
+  "updated": "2026-11-26",
+  "sources": [
+    {
+      "id": "hms",
+      "title": "HMS · Staðfangaskrá",
+      "url": "https://hms.is/gogn-og-maelabord/grunngogntilnidurhals/stadfangaskra"
+    },
+    {
+      "id": "mills",
+      "title": "Íslenskt timbur · Sögunarmyllur og viðarvinnslur",
+      "url": "https://www.islenskttimbur.is/vidarvinnsla"
+    },
+    {
+      "id": "vm",
+      "title": "Skógræktarfélag Íslands · Viðarmiðlun",
+      "url": "https://www.skog.is/vm/"
+    },
+    {
+      "id": "vmtech",
+      "title": "Trétækniráðgjöf · Viðarmiðlun",
+      "url": "https://timbur.is/vidarmidlun/"
+    },
+    {
+      "id": "heidmork",
+      "title": "Skógræktarfélag Reykjavíkur · Viðarafurðir",
+      "url": "https://heidmork.is/vidarafurdir/"
+    },
+    {
+      "id": "logstation",
+      "title": "Land og skógur · Starfsstöðvar",
+      "url": "https://island.is/s/land-og-skogur/starfsstoedvar"
+    },
+    {
+      "id": "logboards",
+      "title": "Land og skógur · Borðviður",
+      "url": "https://island.is/s/land-og-skogur/afurdir-til-solu/bordvidur"
+    },
+    {
+      "id": "skogar",
+      "title": "Skógarafurðir · Vörur og söluaðilar",
+      "url": "https://skogarafurdir.is/vorur"
+    },
+    {
+      "id": "skogarum",
+      "title": "Skógarafurðir · Um vinnsluna",
+      "url": "https://skogarafurdir.is/um-okkur"
+    },
+    {
+      "id": "ilmur",
+      "title": "Ilmur · Skógarhögg og framleiðsla",
+      "url": "https://www.ilmureco.is/about"
+    },
+    {
+      "id": "ilmursala",
+      "title": "Tandrabretti · Endursöluaðilar Ilms",
+      "url": "https://www.tandrabretti.is/endursoluailar"
+    },
+    {
+      "id": "byko",
+      "title": "BYKO · Staðföng verslana",
+      "url": "https://byko.is/thjonusta/um-byko/verslanir"
+    },
+    {
+      "id": "vorverk",
+      "title": "Vorverk · Verslunin í Mosfellsbæ",
+      "url": "https://vorverk.is/pages/contact-us"
+    },
+    {
+      "id": "kjarnavidur",
+      "title": "Skógræktarfélag Eyfirðinga · Eldiviður, kurl og borðviður",
+      "url": "https://www.kjarnaskogur.is/copy-of-um-f%C3%A9lagi%C3%B0"
+    },
+    {
+      "id": "kjarnajol",
+      "title": "Skógræktarfélag Eyfirðinga · Jólatré",
+      "url": "https://www.kjarnaskogur.is/jolatre"
+    },
+    {
+      "id": "vaglir",
+      "title": "Land og skógur · Fræhús og skógarumhirða á Vöglum (2026)",
+      "url": "https://island.is/frett/radherra-afhendir-nyja-fraehusid-a-voeglum"
+    },
+    {
+      "id": "vaglasala",
+      "title": "Land og skógur · Jólatrjáasala á Vöglum (2025)",
+      "url": "https://island.is/s/land-og-skogur/vidburdir/jolatrjaasala-i-vaglaskogi-5-12-2025"
+    },
+    {
+      "id": "hvammur",
+      "title": "Land og skógur · Könglar úr Hvammi í Norðurárdal (2026)",
+      "url": "https://island.is/s/land-og-skogur/frett/gott-grenifraear-a-vesturlandi"
+    },
+    {
+      "id": "bjornskot",
+      "title": "Land og skógur · Plöntudreifing í Björnskoti (2025)",
+      "url": "https://island.is/s/land-og-skogur/frett/glaesilegar-ploentur-i-haustgrodursetningu"
+    },
+    {
+      "id": "kvistabaer",
+      "title": "Kvistabær · Skógarplöntur",
+      "url": "https://www.kvistabaer.is/skogarplontur"
+    },
+    {
+      "id": "solskogar",
+      "title": "Sólskógar · Um gróðrarstöðina",
+      "url": "https://www.solskogar.is/um-okkur"
+    },
+    {
+      "id": "mork",
+      "title": "Gróðrarstöðin Mörk · Garð- og skógarplöntur",
+      "url": "https://mork.is/"
+    },
+    {
+      "id": "tholl",
+      "title": "Skógræktarfélag Hafnarfjarðar · Gróðrarstöðin Þöll",
+      "url": "https://skoghf.is/um-groerarstoeeina-toell/"
+    },
+    {
+      "id": "jol",
+      "title": "Skógræktarfélag Íslands · Jólatrjáavefurinn",
+      "url": "https://www.skog.is/jolatrjaavefurinn/"
+    },
+    {
+      "id": "heidjol",
+      "title": "Skógræktarfélag Reykjavíkur · Jólaviðburðir",
+      "url": "https://heidmork.is/jol/"
+    },
+    {
+      "id": "holms",
+      "title": "Skógræktarfélag Reykjavíkur · Jólaskógur á Hólmsheiði (með hnitum)",
+      "url": "https://heidmork.is/svaedin-okkar/kort/jolaskogur/"
+    },
+    {
+      "id": "hamra",
+      "title": "Skógargátt · Hamrahlíð",
+      "url": "https://www.skogargatt.is/hamrahlid"
+    },
+    {
+      "id": "solbrekka",
+      "title": "Skógargátt · Sólbrekkuskógur",
+      "url": "https://www.skogargatt.is/solbrekkur"
+    },
+    {
+      "id": "brekkusel",
+      "title": "Skógræktarfélag Íslands · Brekkusel úr íslensku timbri (2026)",
+      "url": "https://www.skog.is/nytt-skogarskyli-i-solbrekkuskogi/"
+    },
+    {
+      "id": "gunnfridar",
+      "title": "Skógargátt · Gunnfríðarstaðaskógur",
+      "url": "https://www.skogargatt.is/gunnfridarstadaskogur"
+    },
+    {
+      "id": "tunguskogur",
+      "title": "Skógargátt · Tunguskógur og grisjun",
+      "url": "https://www.skogargatt.is/tunguskogur"
+    },
+    {
+      "id": "akurgerdi",
+      "title": "Skógræktarfélag Íslands · Grisjun í Akurgerði",
+      "url": "https://www.skog.is/akurgerdi-i-oxarfirdi/"
+    },
+    {
+      "id": "logskogar",
+      "title": "Land og skógur · Þjóðskógar",
+      "url": "https://island.is/s/land-og-skogur/is-thjodskogar-lond"
+    },
+    {
+      "id": "log2005",
+      "title": "Skógrækt ríkisins · Rit 2005, bls. 20–21 og 36–39; staðhættir og umhirða",
+      "url": "https://skogur-is.manjaro.stefna.is/static/files/utgafa/arsrit_sr_2005.pdf"
+    },
+    {
+      "id": "logbonds",
+      "title": "Skógræktin · Dæmi um skógarbýli",
+      "url": "https://skogur-is.manjaro.stefna.is/is/nyskograekt/skograekt-a-logbylum/nokkur-skogarbyli"
+    },
+    {
+      "id": "laugaras",
+      "title": "Land og skógur · Greni úr Haukadal í Árböðin og á Þingvelli (2025)",
+      "url": "https://island.is/s/land-og-skogur/frett/timbur-ur-heradi-i-arboedin"
+    },
+    {
+      "id": "lbhi",
+      "title": "Land og skógur · Námskeið LBHÍ í fellingu og grisjun á Hvanneyri (2026)",
+      "url": "https://island.is/s/land-og-skogur/vidburdir/trjafellingar-og-grisjun-namskeid-a-hvanneyri-9-10-2026"
+    },
+    {
+      "id": "mogilsa",
+      "title": "Land og skógur · Mógilsá sem miðstöð skógræktar (2026)",
+      "url": "https://island.is/s/land-og-skogur/frett/mogilsa-midstoed-skograektar-fraedslu-og-samfelagslegrar-thatttoeku"
+    },
+    {
+      "id": "hraundis",
+      "title": "Hraundís · Framleiðsla í Borgarfirði",
+      "url": "https://hraundis.is/about/"
+    },
+    {
+      "id": "hraundisv",
+      "title": "Hraundís · Ilmkjarnaolíur, úrvali",
+      "url": "https://hraundis.is/product-category/ilmkjarnaoliur/"
+    },
+    {
+      "id": "hraundisloc",
+      "title": "Bændablaðið · Viðtal við framleiðanda á Hvanneyri (2024)",
+      "url": "https://www.bbl.is/frettir/vidtal/islensk-framleidsla-a-ilmkjarnaoliu"
+    },
+    {
+      "id": "foss",
+      "title": "Foss Distillery · Birkir úr íslensku birki og söluleiðir",
+      "url": "https://www.fossdistillery.is/products/birkir/"
+    },
+    {
+      "id": "fossloc",
+      "title": "Foss Distillery · Starfsstaðfang",
+      "url": "https://www.fossdistillery.is/contact/"
+    },
+    {
+      "id": "ne",
+      "title": "Natural Earth · Kortagögn 1:10m (v5.1.2)",
+      "url": "https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson"
+    },
+    {
+      "id": "borgarfelag",
+      "title": "Skógræktarfélag Íslands · Skógræktarfélag Borgarfjarðar",
+      "url": "https://www.skog.is/skograektarfelag-borgarfjarear/"
+    },
+    {
+      "id": "solcoords",
+      "title": "OpenStreetMap · Seltjörn (viðmiðun suður af skóginum)",
+      "url": "https://www.openstreetmap.org/way/27231837"
+    },
+    {
+      "id": "lifland",
+      "title": "Lífland · Skráð staðföng verslana",
+      "url": "https://www.lifland.is/is/almennt/opnunartimar"
+    },
+    {
+      "id": "efla",
+      "title": "EFLA · Burðarviður úr Öskjuhlíð í Fljótsdal (2026)",
+      "url": "https://www.efla.is/frettir-og-blogg/efla-hannadi-burdarvirki-ur-islenskum-vid"
+    },
+    {
+      "id": "hamborg",
+      "title": "Bændablaðið · Sveitarstjóri Fljótsdalshrepps um Hamborg og hráefnið (2026)",
+      "url": "https://www.bbl.is/frettir/hus-byggd-ur-islenskum-nytjavid"
+    },
+    {
+      "id": "skoghf",
+      "title": "Skógræktarfélag Hafnarfjarðar · Árstíðasala og kort",
+      "url": "https://skoghf.is/"
+    },
+    {
+      "id": "harvest",
+      "title": "Tandrabretti · Skógarhögg og útkeyrsla",
+      "url": "https://www.tandrabretti.is/skogarhogg"
+    },
+    {
+      "id": "valt",
+      "title": "Skógræktin · Valþjófsstaðir í Núpasveit",
+      "url": "https://skogur-is.manjaro.stefna.is/is/nyskograekt/skograekt-a-logbylum/nokkur-skogarbyli/valthjofsstadir-i-nupasveit"
+    },
+    {
+      "id": "hamrahnit",
+      "title": "Út um allt · Upphaf gönguleiðar við Hamrahlíð",
+      "url": "https://utumallt.is/leid/ulfarsfell-fra-skograektinni"
+    },
+    {
+      "id": "oskjuhlid",
+      "title": "Skógargátt · Öskjuhlíð",
+      "url": "https://www.skogargatt.is/oskjuhlid"
+    }
+  ],
+  "places": [
+    {
+      "id": "heidmork",
+      "name": "Heiðmörk — viðarvinnsla",
+      "operator": "Skógræktarfélag Reykjavíkur",
+      "location": "Þingnesvegur 5, við Elliðavatn",
+      "region": "capital",
+      "roles": [
+        "mill",
+        "product",
+        "sale",
+        "forest",
+        "knowledge"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 64.08639,
+      "lon": -21.76108,
+      "geoRef": "hms",
+      "refs": [
+        "mills",
+        "heidmork"
+      ],
+      "products": [
+        "Borðviður",
+        "Eldiviður",
+        "Viðarkurl"
+      ],
+      "description": "Félagið vinnur meðal annars íslenskan grisjunarvið og selur viðarafurðir í Heiðmörk. Einnig er unnið úr viði sem fellur til í þéttbýli; spyrðu um uppruna og framboð ef það skiptir máli."
+    },
+    {
+      "id": "log-thjorsardalur",
+      "name": "Skriðufell — sögunarmyllan í Þjórsárdal",
+      "operator": "Land og skógur",
+      "location": "Skriðufell, Þjórsárdalur",
+      "region": "south",
+      "roles": [
+        "mill",
+        "product",
+        "forest",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "site",
+      "lat": 64.109,
+      "lon": -19.971,
+      "geoRef": "hms",
+      "refs": [
+        "mills",
+        "logstation",
+        "laugaras"
+      ],
+      "products": [
+        "Borðviður",
+        "Greni",
+        "Sérvinnsla"
+      ],
+      "description": "Sögunarmyllan fletti greni úr Haukadal fyrir Árböðin í Laugarási og gönguleiðir á Þingvöllum. Hnit sýna Skriðufell, ekki inngang að vinnslunni."
+    },
+    {
+      "id": "snaefoksstadir",
+      "name": "Snæfoksstaðir — skógur og sögun",
+      "operator": "Skógræktarfélag Árnesinga",
+      "location": "Snæfoksstaðir, Grímsnes",
+      "region": "south",
+      "roles": [
+        "mill",
+        "forest",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "area",
+      "lat": 64.028,
+      "lon": -20.906,
+      "geoRef": "hms",
+      "refs": [
+        "mills",
+        "jol",
+        "brekkusel"
+      ],
+      "products": [
+        "Borðviður",
+        "Jólatré",
+        "Klæðningarviður"
+      ],
+      "description": "Sögunarmylna og skógræktarsvæði félagsins. Klæðning Brekkusels kom úr Snæfoksstaðaskógi; jólatrjáasala er árstíðabundin."
+    },
+    {
+      "id": "skogarafurdir",
+      "name": "Skógarafurðir í Fljótsdal",
+      "operator": "Skógarafurðir ehf.",
+      "location": "Ytri-Víðivellir 2, Fljótsdalur",
+      "region": "east",
+      "roles": [
+        "mill",
+        "product",
+        "harvest",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 65.00537,
+      "lon": -14.954,
+      "geoRef": "hms",
+      "refs": [
+        "skogar",
+        "skogarum",
+        "vmtech"
+      ],
+      "products": [
+        "Fletting",
+        "Ofnþurrkun",
+        "Panill",
+        "Pallaefni",
+        "Eldiviður",
+        "Skógarylur",
+        "Handverksviður"
+      ],
+      "description": "Vinnur úr innlendu hráefni frá eigin skógi og öðrum skógarbændum. Afurðir ná frá söguðu og þurrkuðu timbri til ylkubba úr sagi og afskurði."
+    },
+    {
+      "id": "hallormsstadur",
+      "name": "Hallormsstaður — viðarvinnsla",
+      "operator": "Land og skógur",
+      "location": "Hallormsstaður, við Lagarfljót",
+      "region": "east",
+      "roles": [
+        "mill",
+        "forest",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "site",
+      "lat": 65.093,
+      "lon": -14.754,
+      "geoRef": "hms",
+      "refs": [
+        "mills",
+        "logstation",
+        "logboards"
+      ],
+      "products": [
+        "Borðviður",
+        "Grisjunarviður"
+      ],
+      "description": "Starfsstöð og sögunarmylna við Hallormsstað. Land og skógur tekur við fyrirspurnum um borðvið og aðrar afurðir úr þjóðskógunum."
+    },
+    {
+      "id": "ilmur-eskifirdi",
+      "name": "Ilmur / Tandrabretti",
+      "operator": "Tandrabretti ehf.",
+      "location": "Strandgata 6, Eskifjörður",
+      "region": "east",
+      "roles": [
+        "harvest",
+        "product",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 65.07723,
+      "lon": -14.03048,
+      "geoRef": "hms",
+      "refs": [
+        "ilmur",
+        "ilmursala"
+      ],
+      "products": [
+        "Vélgrisjun",
+        "Bolaflutningur",
+        "Viðarperlur",
+        "Viðarkol",
+        "Eldiviður",
+        "Kurl"
+      ],
+      "description": "Framleiðandinn lýsir vélvæddu skógarhöggi og flutningum ásamt framleiðslu úr smáviði og vinnsluleifum. Skráð starfsstaðfang er á Eskifirði."
+    },
+    {
+      "id": "kjarnaskogur",
+      "name": "Kjarnaskógur — viðarvinnsla og afurðir",
+      "operator": "Skógræktarfélag Eyfirðinga",
+      "location": "Kjarnaskógur, Akureyri",
+      "region": "north",
+      "roles": [
+        "mill",
+        "sale",
+        "forest"
+      ],
+      "status": "listed",
+      "precision": "area",
+      "lat": 65.644,
+      "lon": -18.091,
+      "geoRef": "hms",
+      "refs": [
+        "mills",
+        "kjarnavidur",
+        "kjarnajol"
+      ],
+      "products": [
+        "Borðviður",
+        "Kurl",
+        "Eldiviður",
+        "Jólatré"
+      ],
+      "description": "Félagið er skráð með sögunarmyllu í Kjarnaskógi og kynnir einnig afurðir og jólatré. Pinninn á við um svæðið, ekki einstakt hús."
+    },
+    {
+      "id": "silfrastadir",
+      "name": "Silfrastaðir — sögun og fletting",
+      "operator": "Silfrastaðir",
+      "location": "Silfrastaðir, Skagafjörður",
+      "region": "north",
+      "roles": [
+        "mill",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "site",
+      "lat": 65.441,
+      "lon": -19.179,
+      "geoRef": "hms",
+      "refs": [
+        "mills",
+        "vm"
+      ],
+      "products": [
+        "Fletting",
+        "Borðviður"
+      ],
+      "description": "Sögunarmyllulistinn skráir vinnsluna á Silfrastöðum. Leita þarf beint til vinnslunnar með sérmál og afhendingartíma."
+    },
+    {
+      "id": "lerkiidjan",
+      "name": "Lerkiiðjan",
+      "operator": "Lerkiiðjan",
+      "location": "Þórisstaðir, norðan Akureyrar",
+      "region": "north",
+      "roles": [
+        "mill",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "area",
+      "lat": 65.772,
+      "lon": -18.072,
+      "geoRef": "hms",
+      "refs": [
+        "mills"
+      ],
+      "products": [
+        "Fletting",
+        "Timbur"
+      ],
+      "description": "Sögunarmyllulistinn staðsetur Lerkiiðjuna á Þórisstöðum við Akureyri. Pinninn sýnir jörðina; hann er ekki staðfestur inngangur í vinnsluna."
+    },
+    {
+      "id": "vaglir",
+      "name": "Vaglir — frævinnsla og sögun",
+      "operator": "Land og skógur",
+      "location": "Vaglir, Fnjóskadalur",
+      "region": "north",
+      "roles": [
+        "grow",
+        "mill",
+        "forest",
+        "sale",
+        "knowledge"
+      ],
+      "status": "listed",
+      "precision": "site",
+      "lat": 65.713,
+      "lon": -17.876,
+      "geoRef": "hms",
+      "refs": [
+        "vaglir",
+        "mills",
+        "vaglasala"
+      ],
+      "products": [
+        "Skógarfræ",
+        "Hrymur",
+        "Fletting",
+        "Grisjunarviður",
+        "Jólatré"
+      ],
+      "description": "Frævinnsla, trjákynbætur, skógarumhirða og sögun. Nýtt fræhús var afhent árið 2026; jólatré voru meðal afurða við sölu árið 2025."
+    },
+    {
+      "id": "borgarfjardarfelag",
+      "name": "Viðarmiðlun — Skógræktarfélag Borgarfjarðar",
+      "operator": "Skógræktarfélag Borgarfjarðar",
+      "location": "Borgarnes (viðmiðunarpunktur)",
+      "region": "west",
+      "roles": [
+        "mill"
+      ],
+      "status": "listed",
+      "precision": "area",
+      "lat": 64.57,
+      "lon": -21.862,
+      "geoRef": "ne",
+      "refs": [
+        "vm",
+        "borgarfelag"
+      ],
+      "products": [
+        "Mat og flokkun hráviðar"
+      ],
+      "description": "Félagið er skráð í Viðarmiðlun. Nákvæm staðsetning viðarvinnslunnar kom ekki fram; hér er merkt við Borgarnes þar sem félagið er með tengilið, ekki við sögunarmyllu."
+    },
+    {
+      "id": "solskogar",
+      "name": "Gróðrarstöðin Sólskógar",
+      "operator": "Sólskógar",
+      "location": "Kjarnaskógur, Akureyri",
+      "region": "north",
+      "roles": [
+        "grow",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "area",
+      "lat": 65.649,
+      "lon": -18.09,
+      "geoRef": "hms",
+      "refs": [
+        "solskogar",
+        "bjornskot"
+      ],
+      "products": [
+        "Skógarplöntur"
+      ],
+      "description": "Gróðrarstöð við Akureyri. Land og skógur skráði móttöku skógarplantna frá Sólskógum í Björnskoti haustið 2025. Pinninn er á Kjarnaskógssvæðinu."
+    },
+    {
+      "id": "kvistabaer",
+      "name": "Kvistabær — skógarplöntur",
+      "operator": "Kvistabær",
+      "location": "Kvistabær, Reykholt í Biskupstungum",
+      "region": "south",
+      "roles": [
+        "grow",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 64.17908,
+      "lon": -20.44466,
+      "geoRef": "hms",
+      "refs": [
+        "kvistabaer",
+        "bjornskot"
+      ],
+      "products": [
+        "Skógarplöntur",
+        "Birki",
+        "Stafafura",
+        "Sitkagreni",
+        "Ösp",
+        "Lerki"
+      ],
+      "description": "Framleiðir plöntur fyrir nytjaskóga, skjólbelti og aðra skógrækt. Plöntur héðan voru sendar í dreifingarstöð Lands og skógar í Björnskoti árið 2025."
+    },
+    {
+      "id": "bjornskot",
+      "name": "Plöntudreifingarstöðin í Björnskoti",
+      "operator": "Land og skógur",
+      "location": "Björnskot, Skeið",
+      "region": "south",
+      "roles": [
+        "grow",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "site",
+      "lat": 64.009,
+      "lon": -20.596,
+      "geoRef": "hms",
+      "refs": [
+        "bjornskot"
+      ],
+      "products": [
+        "Móttaka skógarplantna",
+        "Dreifing"
+      ],
+      "description": "Dreifingarstaður fyrir skógarplöntur til skógarbænda og verkefna Lands og skógar í Árnessýslu. Heimildin lýsir haustdreifingu 2025; þetta er ekki almenn búð."
+    },
+    {
+      "id": "mork",
+      "name": "Gróðrarstöðin Mörk",
+      "operator": "Gróðrarstöðin Mörk",
+      "location": "Stjörnugróf 18, Reykjavík",
+      "region": "capital",
+      "roles": [
+        "grow",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 64.11654,
+      "lon": -21.85023,
+      "geoRef": "hms",
+      "refs": [
+        "mork"
+      ],
+      "products": [
+        "Skógarplöntur",
+        "Trjáplöntur"
+      ],
+      "description": "Uppeldisstöð í Fossvogsdal fyrir garð- og skógarplöntur. Vefur stöðvarinnar lýsir ræktun og beinni sölu."
+    },
+    {
+      "id": "tholl",
+      "name": "Gróðrarstöðin Þöll og afurðasala",
+      "operator": "Skógræktarfélag Hafnarfjarðar",
+      "location": "Við Kaldárselsveg, hjá Hvaleyrarvatni",
+      "region": "capital",
+      "roles": [
+        "grow",
+        "sale"
+      ],
+      "status": "seasonal",
+      "precision": "area",
+      "lat": 64.0405,
+      "lon": -21.9127,
+      "geoRef": "skoghf",
+      "refs": [
+        "tholl",
+        "skoghf"
+      ],
+      "products": [
+        "Skógarplöntur",
+        "Trjáplöntur",
+        "Jólatré",
+        "Eldiviður"
+      ],
+      "description": "Gróðrarstöðin býður eigin framleiðslu, meðal annars skógarplöntur. Félagið auglýsir jólatré, greinar og eldivið að hausti. Athugaðu árstíð og opnun."
+    },
+    {
+      "id": "hvammur-nordurardalur",
+      "name": "Hvammur — grenifræ úr Norðurárdal",
+      "operator": "Land og skógur",
+      "location": "Hvammur, Norðurárdalur í Borgarfirði",
+      "region": "west",
+      "roles": [
+        "grow",
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 64.842,
+      "lon": -21.339,
+      "geoRef": "hms",
+      "refs": [
+        "hvammur"
+      ],
+      "products": [
+        "Grenikönglar",
+        "Trjáfræ",
+        "Grisjun"
+      ],
+      "description": "Í nóvember 2026 var safnað grenikönglum úr skógi í Hvammi; jaðrar voru grisjaðir og fræ unnið áfram á Vöglum. Pinninn er á jörðinni, ekki nákvæmt tínslusvæði."
+    },
+    {
+      "id": "haukadalur",
+      "name": "Haukadalsskógur — uppruni byggingarviðar",
+      "operator": "Land og skógur",
+      "location": "Haukadalur, Bláskógabyggð",
+      "region": "south",
+      "roles": [
+        "forest",
+        "harvest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 64.332,
+      "lon": -20.29,
+      "geoRef": "log2005",
+      "refs": [
+        "laugaras",
+        "logskogar"
+      ],
+      "products": [
+        "Greni",
+        "Bolviður"
+      ],
+      "description": "Greni úr fellingu í Haukadalsskógi fór í sögun í Þjórsárdal og síðan í Árböðin og stíga á Þingvöllum. Hnit eru viðmiðun fyrir skóginn, ekki nákvæmur höggreitur."
+    },
+    {
+      "id": "stalpastadir",
+      "name": "Stálpastaðaskógur",
+      "operator": "Land og skógur",
+      "location": "Stálpastaðir, Skorradalur",
+      "region": "west",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 64.521,
+      "lon": -21.443,
+      "geoRef": "hms",
+      "refs": [
+        "log2005",
+        "hvammur"
+      ],
+      "products": [
+        "Ræktaður skógur",
+        "Grisjun"
+      ],
+      "description": "Skógrækt ríkisins lýsti eldri grisjun í Stálpastaðaskógi. Land og skógur safnaði grenifræi í þjóðskógum Skorradals árið 2026 án þess að sundurliða reiti."
+    },
+    {
+      "id": "tunguskogur",
+      "name": "Tunguskógur — skógrækt og grisjun",
+      "operator": "Skógræktarfélag Ísafjarðar",
+      "location": "Tungudalur, Ísafjörður",
+      "region": "westfjords",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 66.061,
+      "lon": -23.202,
+      "geoRef": "hms",
+      "refs": [
+        "tunguskogur"
+      ],
+      "products": [
+        "Grisjun",
+        "Sitkagreni",
+        "Lerki",
+        "Birki"
+      ],
+      "description": "Ræktaður skógur og náttúrulegt birki í Tungudal. Skógargátt lýsir grisjun frá því um 1980; ekki er sýnd viðarvinnsla eða sölustaður."
+    },
+    {
+      "id": "solbrekkuskogur",
+      "name": "Sólbrekkuskógur og Brekkusel",
+      "operator": "Skógræktarfélag Suðurnesja / Reykjanesbær",
+      "location": "Sólbrekkuskógur, norðan Seltjarnar",
+      "region": "southwest",
+      "roles": [
+        "product",
+        "forest"
+      ],
+      "status": "documented",
+      "precision": "area",
+      "lat": 63.95,
+      "lon": -22.44,
+      "geoRef": "solcoords",
+      "refs": [
+        "brekkusel",
+        "solbrekka"
+      ],
+      "products": [
+        "Skógarskýli",
+        "Klæðning",
+        "Burðarvirki"
+      ],
+      "description": "Brekkusel var vígt í júní 2026. Burðarvirki er úr timbri úr Heiðmörk og klæðning úr Snæfoksstaðaskógi. Pinninn sýnir skógarsvæðið norðan Seltjarnar, ekki nákvæm hnit skýlisins."
+    },
+    {
+      "id": "arbodin",
+      "name": "Árböðin — notkun grenis úr Haukadal",
+      "operator": "Árböðin í Laugarási",
+      "location": "Laugarás, við Iðubrú",
+      "region": "south",
+      "roles": [
+        "product"
+      ],
+      "status": "documented",
+      "precision": "area",
+      "lat": 64.1141,
+      "lon": -20.5024,
+      "geoRef": "hms",
+      "refs": [
+        "laugaras"
+      ],
+      "products": [
+        "Flett og heflað greni"
+      ],
+      "description": "Land og skógur greindi frá afhendingu grenis árið 2025, úr Haukadal og unnu í Þjórsárdal. Þetta er skráð notkun timburs, ekki timbursala."
+    },
+    {
+      "id": "thingvellir",
+      "name": "Gönguleiðir á Þingvöllum — staðbundið greni",
+      "operator": "Þjóðgarðurinn á Þingvöllum",
+      "location": "Þingvellir (viðmiðunarpunktur)",
+      "region": "south",
+      "roles": [
+        "product"
+      ],
+      "status": "documented",
+      "precision": "area",
+      "lat": 64.2571,
+      "lon": -21.1211,
+      "geoRef": "hms",
+      "refs": [
+        "laugaras"
+      ],
+      "products": [
+        "Greni í gönguleiðir"
+      ],
+      "description": "Heimild frá 2025 nefnir að fellingin í Haukadal sem útvegaði timbur í Árböðin hafi einnig verið nýtt í lagfæringar gönguleiða á Þingvöllum. Einstakir stígar eru ekki staðsettir hér."
+    },
+    {
+      "id": "mogilsa",
+      "name": "Mógilsá — miðstöð skógræktar",
+      "operator": "Skógræktarfélag Íslands",
+      "location": "Mógilsá, Kollafjörður",
+      "region": "capital",
+      "roles": [
+        "knowledge"
+      ],
+      "status": "research",
+      "precision": "site",
+      "lat": 64.2092,
+      "lon": -21.7057,
+      "geoRef": "hms",
+      "refs": [
+        "mogilsa"
+      ],
+      "products": [
+        "Fræðsla",
+        "Skógræktarsaga"
+      ],
+      "description": "Sögulegt aðsetur rannsóknastöðvar skógræktar. Land og skógur lýsti árið 2026 áframhaldandi hlutverki Mógilsár sem miðstöðvar skógræktar og fræðslu, án fastrar starfsstöðvar stofnunarinnar."
+    },
+    {
+      "id": "hvanneyri",
+      "name": "Hvanneyri — kennsla og skógarumhirða",
+      "operator": "Landbúnaðarháskóli Íslands",
+      "location": "Hvanneyrargata 3, Hvanneyri",
+      "region": "west",
+      "roles": [
+        "knowledge"
+      ],
+      "status": "research",
+      "precision": "area",
+      "lat": 64.5623,
+      "lon": -21.7703,
+      "geoRef": "hms",
+      "refs": [
+        "lbhi"
+      ],
+      "products": [
+        "Fræðsla",
+        "Felling og grisjun"
+      ],
+      "description": "Endurmenntun LBHÍ hélt bóklegt og verklegt námskeið um trjáfellingu og grisjun á Hvanneyri árið 2026. Pinninn er viðmiðun á Hvanneyri en ekki nákvæmur námskeiðsreitur."
+    },
+    {
+      "id": "hraundis",
+      "name": "Hraundís — eiming úr íslenskum trjám",
+      "operator": "Hraundís",
+      "location": "Hvanneyri og Borgarfjörður (viðmiðun)",
+      "region": "west",
+      "roles": [
+        "product",
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "area",
+      "lat": 64.559,
+      "lon": -21.768,
+      "geoRef": "hms",
+      "refs": [
+        "hraundis",
+        "hraundisv",
+        "hraundisloc"
+      ],
+      "products": [
+        "Ilmkjarnaolía",
+        "Birki",
+        "Sitkagreni",
+        "Stafafura",
+        "Lerki"
+      ],
+      "description": "Hraundís eimar ilmkjarnaolíur úr handtíndum plöntum í Borgarfirði. Heimild tengir framleiðandann við Hvanneyri; pinninn er ekki heimilisfang, verksmiðjudyr eða búð."
+    },
+    {
+      "id": "foss-distillery",
+      "name": "Foss Distillery — íslenskt birki",
+      "operator": "Foss Distillery",
+      "location": "Vesturvör 30B, Kópavogur",
+      "region": "capital",
+      "roles": [
+        "product"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 64.11489,
+      "lon": -21.94051,
+      "geoRef": "hms",
+      "refs": [
+        "foss",
+        "fossloc"
+      ],
+      "products": [
+        "Birkir",
+        "Íslenskt birki"
+      ],
+      "description": "Framleiðandinn notar handtínt íslenskt birki í Birkir. Pinninn sýnir skráð starfsstaðfang fyrirtækisins, ekki skógarreiti þaðan sem birkið kemur."
+    },
+    {
+      "id": "byko-breidd",
+      "name": "BYKO Breidd — íslenskur eldiviður",
+      "operator": "BYKO",
+      "location": "Skemmuvegur 4, Kópavogur",
+      "region": "capital",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 64.10953,
+      "lon": -21.85137,
+      "geoRef": "hms",
+      "refs": [
+        "skogar",
+        "byko"
+      ],
+      "products": [
+        "Skógarylur",
+        "Eldiviður"
+      ],
+      "description": "Skógarafurðir nefnir þessa verslun sem sölustað íslensks eldiviðar og ylkubba. Staðfestu lager hjá versluninni."
+    },
+    {
+      "id": "byko-grandi",
+      "name": "BYKO Grandi — íslenskur eldiviður",
+      "operator": "BYKO",
+      "location": "Fiskislóð 15, Reykjavík",
+      "region": "capital",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 64.15537,
+      "lon": -21.94986,
+      "geoRef": "hms",
+      "refs": [
+        "skogar",
+        "byko"
+      ],
+      "products": [
+        "Eldiviður"
+      ],
+      "description": "Skógarafurðir nefnir Granda sem sölustað eldiviðar úr íslensku hráefni. Staðfestu lager hjá versluninni."
+    },
+    {
+      "id": "byko-akureyri",
+      "name": "BYKO Akureyri — íslenskir ylkubbar",
+      "operator": "BYKO",
+      "location": "Óðinsnes 2, Akureyri",
+      "region": "north",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 65.7002,
+      "lon": -18.13759,
+      "geoRef": "hms",
+      "refs": [
+        "skogar",
+        "byko"
+      ],
+      "products": [
+        "Skógarylur"
+      ],
+      "description": "Skógarafurðir nefnir BYKO á Akureyri sem sölustað ylkubba frá Fljótsdal. Staðfestu lager hjá versluninni."
+    },
+    {
+      "id": "vorverk",
+      "name": "Vorverk — íslenskur eldiviður",
+      "operator": "Vorverk",
+      "location": "Þverholt 2, Mosfellsbær",
+      "region": "capital",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 64.16727,
+      "lon": -21.69691,
+      "geoRef": "hms",
+      "refs": [
+        "skogar",
+        "vorverk"
+      ],
+      "products": [
+        "Eldiviður",
+        "Skógarylur"
+      ],
+      "description": "Vorverk er með verslun í Kjarna í Mosfellsbæ. Skógarafurðir nefnir hana sem sölustað eldiviðar og ylkubba."
+    },
+    {
+      "id": "lifland-reykjavik",
+      "name": "Lífland Reykjavík — endursöluaðili Ilms",
+      "operator": "Lífland",
+      "location": "Korputorg, Blikastaðavegur 2–8, Reykjavík",
+      "region": "capital",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "site",
+      "lat": 64.145,
+      "lon": -21.7542,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "lifland"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Tandrabretti skráir Lífland sem endursöluaðila en birtir eldra staðfang fyrir þessa verslun. Hér er miðað við Korputorg samkvæmt Líflandi; staðfestu framboð þar."
+    },
+    {
+      "id": "lifland-akureyri",
+      "name": "Lífland Akureyri — endursöluaðili Ilms",
+      "operator": "Lífland",
+      "location": "Grímseyjargata 2, Akureyri",
+      "region": "north",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 65.68767,
+      "lon": -18.08062,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "lifland"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Tandrabretti skráir Lífland sem endursöluaðila en birtir eldra staðfang fyrir Akureyri. Hér er miðað við staðfangið sem Lífland birtir; staðfestu framboð þar."
+    },
+    {
+      "id": "lifland-borgarnes",
+      "name": "Lífland Borgarnesi — endursala Ilms",
+      "operator": "Lífland",
+      "location": "Digranesgata 6, Borgarnes",
+      "region": "west",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 64.54122,
+      "lon": -21.90931,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Á endursölulista Tandrabretta fyrir Ilm. Athugaðu framboð hjá versluninni."
+    },
+    {
+      "id": "lifland-blonduos",
+      "name": "Lífland Blönduósi — endursala Ilms",
+      "operator": "Lífland",
+      "location": "Efstabraut 1, Blönduós",
+      "region": "north",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 65.66056,
+      "lon": -20.27136,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Á endursölulista Tandrabretta fyrir Ilm. Athugaðu framboð hjá versluninni."
+    },
+    {
+      "id": "lifland-hvolsvollur",
+      "name": "Lífland Hvolsvelli — endursala Ilms",
+      "operator": "Lífland",
+      "location": "Ormsvöllur 5, Hvolsvöllur",
+      "region": "south",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 63.74775,
+      "lon": -20.22633,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Á endursölulista Tandrabretta fyrir Ilm. Athugaðu framboð hjá versluninni."
+    },
+    {
+      "id": "lifland-selfoss",
+      "name": "Lífland Selfossi — endursala Ilms",
+      "operator": "Lífland",
+      "location": "Austurvegur 69, Selfoss",
+      "region": "south",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 63.93984,
+      "lon": -20.97589,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Á endursölulista Tandrabretta fyrir Ilm. Athugaðu framboð hjá versluninni."
+    },
+    {
+      "id": "buvis",
+      "name": "Búvís — endursala Ilms",
+      "operator": "Búvís",
+      "location": "Grímseyjargata 1, Akureyri",
+      "region": "north",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 65.68814,
+      "lon": -18.08081,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Á endursölulista Tandrabretta fyrir Ilm á Akureyri. Athugaðu lager og staðfang hjá seljanda."
+    },
+    {
+      "id": "kb-borgarnes",
+      "name": "KB Borgarnesi — endursala Ilms",
+      "operator": "KB Borgarnesi",
+      "location": "Egilsholt 1, Borgarnes",
+      "region": "west",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 64.55847,
+      "lon": -21.89608,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Búrekstrardeildin á Egilsholti er á endursölulista Tandrabretta fyrir Ilm. Athugaðu framboð hjá versluninni."
+    },
+    {
+      "id": "baldvin-thorvaldur",
+      "name": "Baldvin og Þorvaldur — endursala Ilms",
+      "operator": "Baldvin og Þorvaldur",
+      "location": "Austurvegur 56, Selfoss",
+      "region": "south",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 63.93713,
+      "lon": -20.98433,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Á endursölulista Tandrabretta fyrir Ilm. Athugaðu framboð hjá versluninni."
+    },
+    {
+      "id": "landsstolpi",
+      "name": "Landsstólpi — endursala Ilms",
+      "operator": "Landsstólpi",
+      "location": "Lyngás 11, Egilsstaðir",
+      "region": "east",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "address",
+      "lat": 65.25955,
+      "lon": -14.39798,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Á endursölulista Tandrabretta fyrir Ilm. Athugaðu framboð og staðfang hjá seljanda."
+    },
+    {
+      "id": "sandholaferja",
+      "name": "Sandhólaferja — endursala Ilms",
+      "operator": "Dýralæknar Sandhólaferju",
+      "location": "Sandhólaferja, Rangárþing ytra",
+      "region": "south",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "site",
+      "lat": 63.827,
+      "lon": -20.6734,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Dýralæknar Sandhólaferju eru á endursölulista Tandrabretta. Athugaðu fyrirkomulag og framboð áður en lagt er af stað."
+    },
+    {
+      "id": "hosk-skagafirdi",
+      "name": "Höskuldsstaðir — endursala Ilms",
+      "operator": "Endursöluaðili Tandrabretta",
+      "location": "Höskuldsstaðir, Skagafjörður",
+      "region": "north",
+      "roles": [
+        "sale"
+      ],
+      "status": "listed",
+      "precision": "area",
+      "lat": 65.536,
+      "lon": -19.29,
+      "geoRef": "hms",
+      "refs": [
+        "ilmursala",
+        "ilmur"
+      ],
+      "products": [
+        "Ilmur",
+        "Viðarperlur"
+      ],
+      "description": "Framleiðandinn skráir endursöluaðila á Höskuldsstöðum í Skagafirði. Pinninn er viðmiðun á jörðinni; ekki er birt heimilisfang eða mælt með óboðinni komu."
+    },
+    {
+      "id": "holmsheidi",
+      "name": "Jólaskógurinn á Hólmsheiði",
+      "operator": "Skógræktarfélag Reykjavíkur",
+      "location": "Hólmsheiði, hjá þjóðvegi 1",
+      "region": "capital",
+      "roles": [
+        "sale",
+        "forest"
+      ],
+      "status": "seasonal",
+      "precision": "site",
+      "lat": 64.09546,
+      "lon": -21.71698,
+      "geoRef": "holms",
+      "refs": [
+        "holms",
+        "heidjol"
+      ],
+      "products": [
+        "Jólatré",
+        "Jólaskógur"
+      ],
+      "description": "Á aðventunni hefur almenningur getað valið og fellt sitt eigið jólatré á afmörkuðu svæði. Skoðaðu upplýsingar félagsins fyrir yfirstandandi tímabil."
+    },
+    {
+      "id": "gunnfridarstadir",
+      "name": "Gunnfríðarstaðaskógur — jólatré",
+      "operator": "Skógræktarfélag Austur-Húnvetninga",
+      "location": "Gunnfríðarstaðir, Austur-Húnavatnssýsla",
+      "region": "north",
+      "roles": [
+        "sale",
+        "forest"
+      ],
+      "status": "seasonal",
+      "precision": "area",
+      "lat": 65.583,
+      "lon": -20.082,
+      "geoRef": "hms",
+      "refs": [
+        "jol",
+        "gunnfridar"
+      ],
+      "products": [
+        "Jólatré",
+        "Jólaskógur"
+      ],
+      "description": "Félagið er skráð með árstíðabundna jólatrjáasölu í skóginum. Kannaðu dagsetningu og aðkomu hjá félaginu."
+    },
+    {
+      "id": "bolholt",
+      "name": "Bolholt — jólaskógur",
+      "operator": "Skógræktarfélag Rangæinga",
+      "location": "Bolholt, Rangárþing ytra",
+      "region": "south",
+      "roles": [
+        "sale",
+        "forest"
+      ],
+      "status": "seasonal",
+      "precision": "area",
+      "lat": 63.937,
+      "lon": -20.158,
+      "geoRef": "hms",
+      "refs": [
+        "jol"
+      ],
+      "products": [
+        "Jólatré",
+        "Jólaskógur"
+      ],
+      "description": "Jólatrjáavefur Skógræktarfélags Íslands skráir jólaskóg á Bolholti. Dagsetningar breytast á milli ára."
+    },
+    {
+      "id": "akurgerdi",
+      "name": "Akurgerði — grisjaður skógur",
+      "operator": "Skógræktarfélag Norður-Þingeyinga",
+      "location": "Við Skinnastað í Öxarfirði",
+      "region": "north",
+      "roles": [
+        "forest",
+        "knowledge"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 66.068,
+      "lon": -16.442,
+      "geoRef": "hms",
+      "refs": [
+        "akurgerdi"
+      ],
+      "products": [
+        "Grisjun",
+        "Trjásafn"
+      ],
+      "description": "Skógræktarfélag Íslands lýsir ræktun og grisjun í Akurgerði og trjásafni á svæðinu. Pinninn miðast við Skinnastað; hann staðfestir ekki sölu á afurðum."
+    },
+    {
+      "id": "tumastadir",
+      "name": "Tumastaðir — söguleg uppeldisstöð",
+      "operator": "Land og skógur",
+      "location": "Tumastaðir, Fljótshlíð",
+      "region": "south",
+      "roles": [
+        "forest",
+        "knowledge"
+      ],
+      "status": "documented",
+      "precision": "site",
+      "lat": 63.7393,
+      "lon": -20.0645,
+      "geoRef": "hms",
+      "refs": [
+        "logstation",
+        "log2005"
+      ],
+      "products": [
+        "Skógrækt",
+        "Söguleg plönturækt"
+      ],
+      "description": "Á Tumastöðum hefur verið gróðrarstöð og þar er skógur með trjásafni. Söguleg plöntuframleiðsla er ekki staðfest sem núverandi almennt framboð."
+    },
+    {
+      "id": "hrolfsstadir",
+      "name": "Hrólfsstaðir — skógarbýli",
+      "operator": "Skógarbændur á Hrólfsstöðum",
+      "location": "Hrólfsstaðir, Jökuldalur",
+      "region": "east",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 65.399,
+      "lon": -14.658,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Hrólfsstaðir á Jökuldal eru nefndir í kynningu Skógræktarinnar á skógarbýlum. Pinninn sýnir jörðina, ekki sölustað eða heimild til að fara um landið."
+    },
+    {
+      "id": "hofdi-dyrafirdi",
+      "name": "Höfði — skógarbýli í Dýrafirði",
+      "operator": "Skógarbændur á Höfða",
+      "location": "Höfði, Dýrafjörður",
+      "region": "westfjords",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 65.877,
+      "lon": -23.43,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Höfði í Dýrafirði er eitt af vestfirskum skógarbýlum sem Skógræktin kynnti. Ekki er staðfest almenn afurðasala eða aðgangur."
+    },
+    {
+      "id": "prestbakkakot",
+      "name": "Prestbakkakot — skógarbýli á Síðu",
+      "operator": "Skógarbændur í Prestbakkakoti",
+      "location": "Prestbakkakot, Síða",
+      "region": "south",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 63.829,
+      "lon": -18.025,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Skógræktin kynnti skógrækt í Prestbakkakoti á Síðu. Merking sýnir svæðið og gefur ekki til kynna almennan aðgang eða sölu."
+    },
+    {
+      "id": "baer-strondum",
+      "name": "Bær I — skógarbýli við Steingrímsfjörð",
+      "operator": "Skógarbændur á Bæ I",
+      "location": "Bær I, Steingrímsfjörður",
+      "region": "westfjords",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 65.705,
+      "lon": -21.425,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Skógræktin fjallaði um Bæ I við Steingrímsfjörð í kynningu á skógarbýlum. Pinninn er viðmiðun fyrir landið, ekki sölustaður."
+    },
+    {
+      "id": "klukkuland",
+      "name": "Klukkuland — skógarbýli í Dýrafirði",
+      "operator": "Skógarbændur á Klukkulandi",
+      "location": "Klukkuland, Dýrafjörður",
+      "region": "westfjords",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 65.933,
+      "lon": -23.547,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Skógarbýli í Dýrafirði skráð í yfirliti Skógræktarinnar. Ekki sýndur aðgangur, viðarvinnsla eða afurðasala."
+    },
+    {
+      "id": "vigholtsstadir",
+      "name": "Vígholtsstaðir — skógarbýli í Dölum",
+      "operator": "Skógarbændur á Vígholtsstöðum",
+      "location": "Vígholtsstaðir, Dalir",
+      "region": "west",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 65.152,
+      "lon": -21.674,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Nefndir í umfjöllun Skógræktarinnar um skógarbýli. Pinninn sýnir jörðina í Dölum, ekki sölustað."
+    },
+    {
+      "id": "eyjolfsstadir-fossardal",
+      "name": "Eyjólfsstaðir — skógarbýli í Fossárdal",
+      "operator": "Skógarbændur á Eyjólfsstöðum",
+      "location": "Eyjólfsstaðir, Fossárdalur",
+      "region": "east",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 64.759,
+      "lon": -14.509,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Eyjólfsstaðir í Fossárdal eru nefndir í kynningu Skógræktarinnar á skógarbýlum. Staðurinn er ekki sama jörð og Eyjólfsstaðir á Völlum."
+    },
+    {
+      "id": "kirkjubol-hvitarsidu",
+      "name": "Kirkjuból — skógarbýli á Hvítársíðu",
+      "operator": "Skógarbændur á Kirkjubóli",
+      "location": "Kirkjuból, Hvítársíða",
+      "region": "west",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 64.708,
+      "lon": -21.07,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Skógræktin kynnti búskap og skógrækt á Kirkjubóli á Hvítársíðu. Merkingin staðfestir ekki sölu eða aðgang að ræktunarsvæðinu."
+    },
+    {
+      "id": "pafastadir",
+      "name": "Páfastaðir — skógarbýli í Skagafirði",
+      "operator": "Skógarbændur á Páfastöðum",
+      "location": "Páfastaðir, Skagafjörður",
+      "region": "north",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 65.632,
+      "lon": -19.52,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Páfastaðir eru nefndir sem skógarbýli í kynningu Skógræktarinnar. Nákvæmir skógarreitir og framboð eru ekki staðfest hér."
+    },
+    {
+      "id": "midhus-heradi",
+      "name": "Miðhús — skógarbýli á Héraði",
+      "operator": "Skógarbændur á Miðhúsum",
+      "location": "Miðhús, Fljótsdalshérað",
+      "region": "east",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 65.265,
+      "lon": -14.372,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Miðhús á Héraði eru í yfirliti Skógræktarinnar um skógarbýli. Pinninn er viðmiðun, ekki nákvæmur skógarreitur."
+    },
+    {
+      "id": "galtalaekur-biskupstungum",
+      "name": "Galtalækur — skógarbýli í Biskupstungum",
+      "operator": "Skógarbændur á Galtalæk",
+      "location": "Galtalækur, Biskupstungur",
+      "region": "south",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 64.179,
+      "lon": -20.378,
+      "geoRef": "hms",
+      "refs": [
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Skógræktin kynnti skógarbýlið Galtalæk í Biskupstungum. Ekki rugla saman við samnefndan stað í Rangárþingi."
+    },
+    {
+      "id": "kluftir",
+      "name": "Kluftir — haustgróðursetning",
+      "operator": "Skógarbændur á Kluftum",
+      "location": "Kluftir, Hrunamannahreppur",
+      "region": "south",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 64.199,
+      "lon": -20.162,
+      "geoRef": "hms",
+      "refs": [
+        "bjornskot"
+      ],
+      "products": [
+        "Skógrækt á lögbýli",
+        "Gróðursetning"
+      ],
+      "description": "Land og skógur lýsti afhendingu plantna úr Björnskoti til gróðursetningar á Kluftum árið 2025. Pinninn sýnir jörðina, ekki staðsetningu einstakra trjáreita."
+    },
+    {
+      "id": "valthjofsstadir",
+      "name": "Valþjófsstaðir — skógarbýli í Núpasveit",
+      "operator": "Skógarbændur á Valþjófsstöðum",
+      "location": "Valþjófsstaðir, sunnan Kópaskers",
+      "region": "north",
+      "roles": [
+        "forest"
+      ],
+      "status": "forest",
+      "precision": "area",
+      "lat": 66.235,
+      "lon": -16.422,
+      "geoRef": "hms",
+      "refs": [
+        "valt",
+        "logbonds"
+      ],
+      "products": [
+        "Skógrækt á lögbýli"
+      ],
+      "description": "Skógræktin fjallar um ræktunina á Valþjófsstöðum í Núpasveit, sem hófst 2002. Pinninn er á jörðinni, ekki við inngang eða sölustað."
+    },
+    {
+      "id": "hamrahlid",
+      "name": "Hamrahlíð — jólatré",
+      "operator": "Skógræktarfélag Mosfellsbæjar",
+      "location": "Hamrahlíð við Úlfarsfell",
+      "region": "capital",
+      "roles": [
+        "sale",
+        "forest"
+      ],
+      "status": "seasonal",
+      "precision": "area",
+      "lat": 64.152,
+      "lon": -21.738,
+      "geoRef": "hamrahnit",
+      "refs": [
+        "jol",
+        "hamra"
+      ],
+      "products": [
+        "Jólatré",
+        "Jólaskógur"
+      ],
+      "description": "Félagið er skráð með jólatrjáasölu í Hamrahlíð. Pinninn miðast við upphaf gönguleiðar við skógræktarsvæðið; staðfestu söludaga og aðkomu hjá félaginu."
+    },
+    {
+      "id": "hamborg",
+      "name": "Hamborg — íbúðarhús úr íslenskum nytjaviði",
+      "operator": "Fljótsdalshreppur / Skógarafurðir",
+      "location": "Hamborg, Fljótsdalur",
+      "region": "east",
+      "roles": [
+        "product"
+      ],
+      "status": "documented",
+      "precision": "area",
+      "lat": 65.05,
+      "lon": -14.925,
+      "geoRef": "hms",
+      "refs": [
+        "efla",
+        "hamborg"
+      ],
+      "products": [
+        "Burðarviður",
+        "Sitkagreni",
+        "Klæðningar"
+      ],
+      "description": "Verkfræðistofan EFLA lýsti húsinu í byggingu í ágúst 2026. Burðarvirkið nýtir sitkagreni úr Öskjuhlíð sem var sagað hjá Skógarafurðum. Pinninn er á Hamborgarsvæðinu."
+    },
+    {
+      "id": "oskjuhlid",
+      "name": "Öskjuhlíð — uppruni sitkagrenis",
+      "operator": "Tandrabretti / Skógarafurðir",
+      "location": "Öskjuhlíð, Reykjavík",
+      "region": "capital",
+      "roles": [
+        "harvest",
+        "forest"
+      ],
+      "status": "documented",
+      "precision": "area",
+      "lat": 64.13,
+      "lon": -21.92,
+      "geoRef": "oskjuhlid",
+      "refs": [
+        "efla",
+        "hamborg",
+        "harvest"
+      ],
+      "products": [
+        "Sitkagreni",
+        "Bolviður"
+      ],
+      "description": "Sitkagreni úr fellingu í Öskjuhlíð var flutt austur, flett í Fljótsdal og nýtt í burðarvirki húss. Þetta er heimild um tiltekna fellingu, ekki núverandi sala eða nákvæmur höggreitur."
+    }
+  ]
+}

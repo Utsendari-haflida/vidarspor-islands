@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="is">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gagnvirkt Íslandskort yfir virðiskeðju íslensks timburs og annarra skógarafurða. Leitaðu að ræktun, vinnslu, afurðum og sölustöðum.">
+  <meta name="theme-color" content="#f4efe2">
+  <title>Viðarspor Íslands — atlas skógarafurða</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="./assets/vendor/cluster.css">
+  <link rel="stylesheet" href="./assets/atlas.css">
+  <script defer src="./assets/vendor/leaflet.js"></script>
+  <script defer src="./assets/vendor/cluster.js"></script>
+  <script type="module" src="./assets/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#directory-title">Fara í staðaskrá</a>
+  <header class="mast">
+    <div class="identity">
+      <img src="./assets/mark.svg" width="46" height="46" alt="">
+      <div><p class="eyebrow">Atlas íslenskra skógarafurða</p><h1>Viðarspor Íslands</h1></div>
+    </div>
+    <div class="mast-actions"><a href="#um-kortid" id="about-link" class="secondary">Um kortið</a><button type="button" id="exports" class="secondary" disabled>Gögn ↗</button></div>
+  </header>
+  <main id="atlas" class="atlas" data-view="map" aria-busy="true">
+    <nav class="mobile-views" aria-label="Sýn"><button type="button" data-view="map" aria-pressed="true">Kort</button><button type="button" data-view="list" aria-pressed="false">Staðaskrá</button></nav>
+    <section class="mapframe" aria-label="Gagnvirkt Íslandskort">
+      <div id="map" aria-label="Kort. Notaðu örvatakka til að færa kortið og plús eða mínus til að þysja."></div>
+      <div class="map-caption"><span class="tiny-mark" aria-hidden="true"></span><span id="map-count">Hleð korti…</span></div>
+      <button type="button" class="map-home" id="map-home" title="Sýna allt Ísland" aria-label="Sýna allt Ísland" disabled>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 3H3v6m12-6h6v6M9 21H3v-6m12 6h6v-6"/><circle cx="12" cy="12" r="2"/></svg>
+      </button>
+      <noscript><p class="map-message">Kveiktu á JavaScript til að nota kortið. <a href="./assets/data/places.json">Skoða gagnaskrána</a>.</p></noscript>
+      <p id="map-error" class="map-message" hidden></p>
+    </section>
+    <aside class="directory" aria-labelledby="directory-title">
+      <div class="directory-controls">
+        <div class="directory-head"><div><p class="eyebrow">Frá fræi til afurðar</p><h2 id="directory-title" tabindex="-1">Staðaskrá</h2></div><button type="button" id="reset" class="text-button" disabled>Hreinsa</button></div>
+        <label class="search" for="query"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="sr-only">Leita að stað, aðila eða afurð</span><input type="search" id="query" placeholder="Leita að stað, aðila eða afurð" autocomplete="off"></label>
+        <fieldset class="role-field"><legend>ÞREP VIRÐISKEÐJUNNAR</legend><div class="roles" id="roles"></div></fieldset>
+        <div class="selects"><label>Landshluti<select id="region"><option value="">Allir landshlutar</option></select></label><label>Staða staðar<select id="status"><option value="">Allar stöður</option></select></label></div>
+        <p class="resultbar" id="results-count" role="status" aria-live="polite">Sæki staðaskrá…</p>
+      </div>
+      <ul class="results" id="results" aria-label="Staðir sem passa við síurnar"></ul>
+      <p class="empty" id="empty" hidden>Enginn staður passar við leitina. Prófaðu önnur leitarorð eða hreinsaðu síurnar.</p>
+    </aside>
+  </main>
+  <section class="about" id="um-kortid" aria-labelledby="about-title">
+    <div><p class="eyebrow">Aðferð og þekja</p><h2 id="about-title">Frá skógi á markað</h2><p>Opnaðu pinna til að sjá hlutverk, afurðir og heimildir. Tölur á kortinu merkja hópa pinna sem skarast. Brotin útlína merkir nálgun á stað eða svæði, ekki staðfestan inngang eða landamerki. Litur og bókstafur sýna aðalhlutverk staðarins.</p></div>
+    <div><h3>Úr opinberum heimildum</h3><p>Safnið er ekki opinber heildarskrá og staðfestir ekki birgðir, afköst, vottun eða rétt til umferðar. Árstíðabundin sala og eldri framkvæmdir eru merktar sérstaklega. Almennir timbursalar eru aðeins teknir með ef heimild tengir þá við afurð úr íslenskum skógi.</p><p class="updated" id="updated"></p></div>
+  </section>
+  <footer class="foot"><span>VIÐARSPOR ÍSLANDS</span><a id="repository" href="https://github.com/Utsendari-haflida/vidarspor-islands">Kóði, gögn og leiðréttingar ↗</a><a href="https://www.naturalearthdata.com/about/terms-of-use/">Grunnkort: Natural Earth</a><a href="https://www.openstreetmap.org/copyright">Viðmið við Seltjörn: © OpenStreetMap contributors</a></footer>
+  <dialog id="detail" class="dialog" aria-labelledby="detail-title">
+    <div class="dialog-controls"><p class="eyebrow">Staður í atlasinum</p><button type="button" data-close class="secondary" aria-label="Loka staðarupplýsingum">Loka ×</button></div>
+    <div id="detail-body"></div>
+  </dialog>
+  <dialog id="download" class="dialog" aria-labelledby="download-title">
+    <div class="dialog-controls"><p class="eyebrow">Gagnaskrá</p><button type="button" data-close class="secondary" aria-label="Loka gagnaskrá">Loka ×</button></div>
+    <h2 id="download-title">Sækja staði</h2><p>Hnit eru í WGS84. Hver færsla inniheldur tengla á heimildir um starfsemi og staðsetningu.</p>
+    <div class="download-actions"><button type="button" class="secondary" data-format="csv">CSV</button><button type="button" class="secondary" data-format="geojson">GeoJSON</button><a class="secondary" href="./assets/data/places.json" download>Öll frumgögn (JSON)</a></div>
+    <label class="download-check"><input type="checkbox" id="export-filtered"> Aðeins sýnilegir staðir</label>
+  </dialog>
+</body>
+</html>
